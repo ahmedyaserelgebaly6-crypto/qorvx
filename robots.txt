@@ -1,0 +1,8 @@
+# robots.txt — QORVX
+# استبدل الدومين هنا وفي sitemap.xml لو غيّرت الاستضافة.
+
+User-agent: *
+Allow: /
+
+# ملفات مساعدة للزواحف
+Sitemap: https://ahmedyaserelgebaly6-crypto.github.io/qorvx/sitemap.xml
